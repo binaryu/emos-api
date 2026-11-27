@@ -1,0 +1,145 @@
+{
+  "name": "查询用户订阅信息",
+  "id": "2c35e551-ca35-401a-bd31-92d0b968265d",
+  "protocolProfileBehavior": {
+    "disableBodyPruning": true
+  },
+  "request": {
+    "method": "GET",
+    "header": [],
+    "url": {
+      "raw": "{{url}}/api/pay/getUserSubscribe?user_id=eXD3VD3Y1s",
+      "host": [
+        "{{url}}"
+      ],
+      "path": [
+        "api",
+        "pay",
+        "getUserSubscribe"
+      ],
+      "query": [
+        {
+          "key": "user_id",
+          "value": "eXD3VD3Y1s"
+        }
+      ]
+    },
+    "description": "- `is_enable` 是否对服务商开启了订阅\n- `carrot_count` 用户开启的总额度\n- `carrot_used` 已使用的额度"
+  },
+  "response": [
+    {
+      "id": "159a8687-cca3-4280-9d9d-fb021cfc66e6",
+      "name": "未开启",
+      "originalRequest": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/pay/getUserSubscribe?user_id=eXD3VD3Y1s",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "pay",
+            "getUserSubscribe"
+          ],
+          "query": [
+            {
+              "key": "user_id",
+              "value": "eXD3VD3Y1s"
+            }
+          ]
+        }
+      },
+      "status": "OK",
+      "code": 200,
+      "_postman_previewlanguage": null,
+      "header": [
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8000"
+        },
+        {
+          "key": "Connection",
+          "value": "close"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, private"
+        },
+        {
+          "key": "Date",
+          "value": "Thu, 26 Nov 2026 13:41:11 GMT"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ],
+      "cookie": [],
+      "responseTime": null,
+      "body": "{\n    \"is_enable\": false,\n    \"carrot_count\": 0,\n    \"carrot_used\": 0,\n    \"updated_at\": null\n}"
+    },
+    {
+      "id": "5549f817-6db7-47f0-851d-522e3a33a3bb",
+      "name": "已开启",
+      "originalRequest": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/pay/getUserSubscribe?user_id=eXD3VD3Y1s",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "pay",
+            "getUserSubscribe"
+          ],
+          "query": [
+            {
+              "key": "user_id",
+              "value": "eXD3VD3Y1s"
+            }
+          ]
+        }
+      },
+      "status": "OK",
+      "code": 200,
+      "_postman_previewlanguage": null,
+      "header": [
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8000"
+        },
+        {
+          "key": "Connection",
+          "value": "close"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, private"
+        },
+        {
+          "key": "Date",
+          "value": "Thu, 26 Nov 2026 14:38:11 GMT"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ],
+      "cookie": [],
+      "responseTime": null,
+      "body": "{\n    \"is_enable\": true,\n    \"carrot_count\": 7708,\n    \"carrot_used\": 10,\n    \"updated_at\": \"2026-11-26T14:37:47.000000Z\"\n}"
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "name": "更新订阅状态",
+  "id": "d17aea20-bd17-4f73-8852-5e257ec3f386",
+  "protocolProfileBehavior": {
+    "disableBodyPruning": true
+  },
+  "request": {
+    "method": "PUT",
+    "header": [],
+    "url": {
+      "raw": "{{url}}/api/user/pay/subscribe/change?pay_service_id=1000",
+      "host": [
+        "{{url}}"
+      ],
+      "path": [
+        "api",
+        "user",
+        "pay",
+        "subscribe",
+        "change"
+      ],
+      "query": [
+        {
+          "key": "pay_service_id",
+          "value": "1000",
+          "description": "服务商ID"
+        }
+      ]
+    }
+  },
+  "response": [
+    {
+      "id": "ede0e6d4-8e0a-498a-8194-63342964ad56",
+      "name": "更新订阅状态",
+      "originalRequest": {
+        "method": "PUT",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/user/pay/subscribe/change?pay_service_id=1",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "user",
+            "pay",
+            "subscribe",
+            "change"
+          ],
+          "query": [
+            {
+              "key": "pay_service_id",
+              "value": "1",
+              "description": "服务商ID"
+            }
+          ]
+        }
+      },
+      "status": "OK",
+      "code": 200,
+      "_postman_previewlanguage": "",
+      "header": [
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8000"
+        },
+        {
+          "key": "Connection",
+          "value": "close"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, private"
+        },
+        {
+          "key": "Date",
+          "value": "Thu, 26 Nov 2026 14:22:44 GMT"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ],
+      "cookie": [
+        {
+          "expires": "Invalid Date",
+          "domain": "",
+          "path": ""
+        }
+      ],
+      "responseTime": null,
+      "body": "{\n    \"is_enable\": true,\n    // 当前授信总额度\n    \"carrot_count\": 7708\n}"
+    }
+  ]
+}

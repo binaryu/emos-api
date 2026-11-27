@@ -1,0 +1,153 @@
+{
+  "name": "对订阅的用户进行扣款",
+  "id": "d8255985-119b-406e-9cff-10f85b7c644b",
+  "protocolProfileBehavior": {
+    "disableBodyPruning": true
+  },
+  "request": {
+    "method": "POST",
+    "header": [],
+    "body": {
+      "mode": "raw",
+      "raw": "{\n    \"user_id\": \"eXD3VD3Y1s\",\n    // 以下字段和创建订单规则相同\n    \"carrot\": 10,\n    \"name\": \"过桥费\",\n    \"param\": null\n}",
+      "options": {
+        "raw": {
+          "language": "json"
+        }
+      }
+    },
+    "url": {
+      "raw": "{{url}}/api/pay/paymentUserSubscribe",
+      "host": [
+        "{{url}}"
+      ],
+      "path": [
+        "api",
+        "pay",
+        "paymentUserSubscribe"
+      ]
+    }
+  },
+  "response": [
+    {
+      "id": "99b04a9d-2d38-47fe-9aa4-c7aa9ab08594",
+      "name": "失败",
+      "originalRequest": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"user_id\": \"eXD3VD3Y1s\",\n    // 以下字段和创建订单规则相同\n    \"carrot\": 10,\n    \"name\": \"过桥费\",\n    \"param\": null\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/pay/paymentUserSubscribe",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "pay",
+            "paymentUserSubscribe"
+          ]
+        }
+      },
+      "status": "Unprocessable Content",
+      "code": 422,
+      "_postman_previewlanguage": null,
+      "header": [
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8000"
+        },
+        {
+          "key": "Connection",
+          "value": "close"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, private"
+        },
+        {
+          "key": "Date",
+          "value": "Thu, 26 Nov 2026 14:00:10 GMT"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ],
+      "cookie": [],
+      "responseTime": null,
+      "body": "{\n    \"message\": \"用户未授权订阅功能\"\n}"
+    },
+    {
+      "id": "6b6a3429-f993-4c99-8bc0-d8bca2810862",
+      "name": "成功",
+      "originalRequest": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"user_id\": \"eXD3VD3Y1s\",\n    // 以下字段和创建订单规则相同\n    \"carrot\": 10,\n    \"name\": \"过桥费\",\n    \"param\": null\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{url}}/api/pay/paymentUserSubscribe",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "pay",
+            "paymentUserSubscribe"
+          ]
+        }
+      },
+      "status": "OK",
+      "code": 200,
+      "_postman_previewlanguage": null,
+      "header": [
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8000"
+        },
+        {
+          "key": "Connection",
+          "value": "close"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, private"
+        },
+        {
+          "key": "Date",
+          "value": "Thu, 26 Nov 2026 14:37:47 GMT"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ],
+      "cookie": [],
+      "responseTime": null,
+      "body": "{\n    \"no\": \"20261126223747payaWkzrO\"\n}"
+    }
+  ]
+}

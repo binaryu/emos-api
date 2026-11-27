@@ -28,5 +28,7 @@
 | [查询用户信息](<查询用户信息.json>) | `GET` | `/api/pay/getUserInfo` |
 | [给用户发送邮件通知](<给用户发送邮件通知.json>) | `POST` | `/api/pay/sendNotifyEmail` |
 | [查询用户签到信息](<查询用户签到信息.json>) | `GET` | `/api/pay/getUserSign` |
+| [查询用户订阅信息](<查询用户订阅信息.json>) | `GET` | `/api/pay/getUserSubscribe` |
+| [对订阅的用户进行扣款](<对订阅的用户进行扣款.json>) | `POST` | `/api/pay/paymentUserSubscribe` |
 
 <!-- Postman 目录 ID: a3af5d4c-d749-4c60-94b6-aab345c323e5 -->

@@ -1,0 +1,97 @@
+{
+  "name": "修改授信额度",
+  "id": "c4aeb7f4-bd73-46e7-8c87-dda239370cac",
+  "protocolProfileBehavior": {
+    "disableBodyPruning": true
+  },
+  "request": {
+    "method": "POST",
+    "header": [],
+    "url": {
+      "raw": "{{url}}/api/user/pay/subscribe/quota?pay_service_id=1&quota=1",
+      "host": [
+        "{{url}}"
+      ],
+      "path": [
+        "api",
+        "user",
+        "pay",
+        "subscribe",
+        "quota"
+      ],
+      "query": [
+        {
+          "key": "pay_service_id",
+          "value": "1"
+        },
+        {
+          "key": "quota",
+          "value": "1",
+          "description": "当前授信额度"
+        }
+      ]
+    }
+  },
+  "response": [
+    {
+      "id": "194d18b2-a1b1-473e-a74e-fdf918a4b83f",
+      "name": "修改授信额度",
+      "originalRequest": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/user/pay/subscribe/quota?pay_service_id=1&quota=1",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "user",
+            "pay",
+            "subscribe",
+            "quota"
+          ],
+          "query": [
+            {
+              "key": "pay_service_id",
+              "value": "1"
+            },
+            {
+              "key": "quota",
+              "value": "1",
+              "description": "当前授信额度"
+            }
+          ]
+        }
+      },
+      "status": "No Content",
+      "code": 204,
+      "_postman_previewlanguage": null,
+      "header": [
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8000"
+        },
+        {
+          "key": "Connection",
+          "value": "close"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, private"
+        },
+        {
+          "key": "Date",
+          "value": "Thu, 26 Nov 2026 14:29:51 GMT"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ],
+      "cookie": [],
+      "responseTime": null,
+      "body": null
+    }
+  ]
+}

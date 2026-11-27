@@ -1,0 +1,80 @@
+{
+  "name": "订阅过的服务商列表",
+  "id": "1b82a700-7bc9-4c34-924f-efd479034b2b",
+  "protocolProfileBehavior": {
+    "disableBodyPruning": true
+  },
+  "request": {
+    "method": "GET",
+    "header": [],
+    "url": {
+      "raw": "{{url}}/api/user/pay/subscribe/subscribe",
+      "host": [
+        "{{url}}"
+      ],
+      "path": [
+        "api",
+        "user",
+        "pay",
+        "subscribe",
+        "subscribe"
+      ]
+    },
+    "description": "`carrot_count` - `carrot_used` 是当前剩余的授信额度 可能为负数\n服务商每次扣款后 都会更新 `carrot_used`"
+  },
+  "response": [
+    {
+      "id": "67ab274e-ca2e-4ff7-b525-0cb321363e63",
+      "name": "订阅过的服务商列表",
+      "originalRequest": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/user/pay/subscribe/subscribe",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "user",
+            "pay",
+            "subscribe",
+            "subscribe"
+          ]
+        }
+      },
+      "status": "OK",
+      "code": 200,
+      "_postman_previewlanguage": null,
+      "header": [
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8000"
+        },
+        {
+          "key": "Connection",
+          "value": "close"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, private"
+        },
+        {
+          "key": "Date",
+          "value": "Thu, 26 Nov 2026 14:24:44 GMT"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ],
+      "cookie": [],
+      "responseTime": null,
+      "body": "[\n    {\n        \"pay_service_id\": 1,\n        \"carrot_count\": 7708,\n        \"carrot_used\": 0,\n        \"is_enable\": true,\n        \"updated_at\": \"2026-11-26T14:22:44.000000Z\"\n    }\n]"
+    }
+  ]
+}

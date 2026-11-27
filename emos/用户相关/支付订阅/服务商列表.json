@@ -1,0 +1,86 @@
+{
+  "name": "服务商列表",
+  "id": "52e47dcb-8e0c-4ff6-a001-065d41e5d648",
+  "protocolProfileBehavior": {
+    "disableBodyPruning": true
+  },
+  "request": {
+    "method": "GET",
+    "header": [],
+    "url": {
+      "raw": "{{url}}/api/user/pay/subscribe/service?user_id=",
+      "host": [
+        "{{url}}"
+      ],
+      "path": [
+        "api",
+        "user",
+        "pay",
+        "subscribe",
+        "service"
+      ],
+      "query": [
+        {
+          "key": "user_id",
+          "value": "",
+          "description": "服务商用户ID"
+        }
+      ]
+    }
+  },
+  "response": [
+    {
+      "id": "5a9238a6-261e-4ced-9ad3-66a285825c92",
+      "name": "服务商列表",
+      "originalRequest": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{url}}/api/user/pay/subscribe/service",
+          "host": [
+            "{{url}}"
+          ],
+          "path": [
+            "api",
+            "user",
+            "pay",
+            "subscribe",
+            "service"
+          ]
+        }
+      },
+      "status": "OK",
+      "code": 200,
+      "_postman_previewlanguage": null,
+      "header": [
+        {
+          "key": "Host",
+          "value": "127.0.0.1:8000"
+        },
+        {
+          "key": "Connection",
+          "value": "close"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, private"
+        },
+        {
+          "key": "Date",
+          "value": "Thu, 26 Nov 2026 14:21:37 GMT"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json"
+        },
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        }
+      ],
+      "cookie": [],
+      "responseTime": null,
+      "body": "{\n    \"page\": 1,\n    \"page_size\": 15,\n    \"total\": 1,\n    \"items\": [\n        {\n            \"pay_service_id\": 1000,\n            \"name\": \"名称\",\n            \"description\": \"简介\",\n            \"user_id\": \"eXD3VD3Y1s\",\n            \"username\": \"admintest\",\n            \"avatar\": null\n        }\n    ]\n}"
+    }
+  ]
+}

@@ -8,7 +8,7 @@
     "method": "GET",
     "header": [],
     "url": {
-      "raw": "{{url}}/api/pay/getUserInfo?user_id=ewd3n7ex8s&username=&telegram_user_id=",
+      "raw": "{{url}}/api/pay/getUserInfo?user_id=eXD3VD3Y1s&username=&telegram_user_id=",
       "host": [
         "{{url}}"
       ],
@@ -20,7 +20,7 @@
       "query": [
         {
           "key": "user_id",
-          "value": "ewd3n7ex8s"
+          "value": "eXD3VD3Y1s"
         },
         {
           "key": "username",
@@ -28,8 +28,7 @@
         },
         {
           "key": "telegram_user_id",
-          "value": "",
-          "type": "text"
+          "value": ""
         }
       ]
     },

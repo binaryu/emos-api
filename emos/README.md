@@ -14,7 +14,7 @@ Apifox 导入：下载 [apifox.json](<apifox.json>)，在“项目设置 → 导
 > 上游集合：`api`（`6b2a25c4-59a6-4793-a958-01bbd27dec5c`）
 > 来源：https://www.postman.com/_api/collection/51442337-6b2a25c4-59a6-4793-a958-01bbd27dec5c?populate=true&format=2.1.0
 
-21 个模块 · 31 个子目录 · 192 个请求 · 205 个响应示例
+21 个模块 · 32 个子目录 · 198 个请求 · 213 个响应示例
 
 目录说明见各目录的 `README.md`；公共配置见 [集合信息.json](<集合信息.json>)。
 
@@ -29,7 +29,7 @@ Apifox 导入：下载 [apifox.json](<apifox.json>)，在“项目设置 → 导
 
 ## 用户相关
 
-目录 [用户相关/](<用户相关/>) · 13 个请求 · [README.md](<用户相关/README.md>)
+目录 [用户相关/](<用户相关/>) · 17 个请求 · [README.md](<用户相关/README.md>)
 
 | 请求 | 方法 | 路径 |
 | --- | --- | --- |
@@ -64,6 +64,17 @@ Apifox 导入：下载 [apifox.json](<apifox.json>)，在“项目设置 → 导
 | 请求 | 方法 | 路径 |
 | --- | --- | --- |
 | [观影记录](<用户相关/统计/视频类/观影记录.json>) | `GET` | `/api/user/stats/video/history` |
+
+### 支付订阅
+
+目录 [用户相关/支付订阅/](<用户相关/支付订阅/>) · 4 个请求 · [README.md](<用户相关/支付订阅/README.md>)
+
+| 请求 | 方法 | 路径 |
+| --- | --- | --- |
+| [服务商列表](<用户相关/支付订阅/服务商列表.json>) | `GET` | `/api/user/pay/subscribe/service` |
+| [订阅过的服务商列表](<用户相关/支付订阅/订阅过的服务商列表.json>) | `GET` | `/api/user/pay/subscribe/subscribe` |
+| [更新订阅状态](<用户相关/支付订阅/更新订阅状态.json>) | `PUT` | `/api/user/pay/subscribe/change` |
+| [修改授信额度](<用户相关/支付订阅/修改授信额度.json>) | `POST` | `/api/user/pay/subscribe/quota` |
 
 ## 邀请相关
 
@@ -321,7 +332,7 @@ Apifox 导入：下载 [apifox.json](<apifox.json>)，在“项目设置 → 导
 
 ## 支付相关
 
-目录 [支付相关/](<支付相关/>) · 12 个请求 · [README.md](<支付相关/README.md>)
+目录 [支付相关/](<支付相关/>) · 14 个请求 · [README.md](<支付相关/README.md>)
 
 | 请求 | 方法 | 路径 |
 | --- | --- | --- |
@@ -337,6 +348,8 @@ Apifox 导入：下载 [apifox.json](<apifox.json>)，在“项目设置 → 导
 | [查询用户信息](<支付相关/查询用户信息.json>) | `GET` | `/api/pay/getUserInfo` |
 | [给用户发送邮件通知](<支付相关/给用户发送邮件通知.json>) | `POST` | `/api/pay/sendNotifyEmail` |
 | [查询用户签到信息](<支付相关/查询用户签到信息.json>) | `GET` | `/api/pay/getUserSign` |
+| [查询用户订阅信息](<支付相关/查询用户订阅信息.json>) | `GET` | `/api/pay/getUserSubscribe` |
+| [对订阅的用户进行扣款](<支付相关/对订阅的用户进行扣款.json>) | `POST` | `/api/pay/paymentUserSubscribe` |
 
 ## 商城相关
 
